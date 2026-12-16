@@ -1,8 +1,8 @@
 # 近月現期價差監測
 
-[下載 Windows x64 單檔執行程式（富邦 Neo SDK 2.5.0）](https://github.com/zhibinlin0203/fubon_neo_api/raw/refs/heads/main/BasisMonitor/BasisMonitor-SDK-2.5.0-Windows-x64.exe)
+[下載 Windows x64 ZIP 壓縮檔（富邦 Neo SDK 2.5.0）](https://github.com/zhibinlin0203/fubon_neo_api/raw/refs/heads/main/BasisMonitor/BasisMonitor-SDK-2.5.0-Windows-x64.zip)
 
-下載後直接雙擊執行，無須另裝 Python 或 SDK。程式會核對套件與原生模組版本，兩者都必須是 2.5.0。此版本未做數位簽章。
+下載後先按右鍵選擇「解壓縮全部」，再雙擊資料夾內的 EXE，無須另裝 Python 或 SDK。程式會核對套件與原生模組版本，兩者都必須是 2.5.0。此版本未做數位簽章。
 
 ## 使用方式
 
@@ -15,7 +15,6 @@
 
 ## 檔案校驗
 
-Windows PowerShell 可執行 `Get-FileHash .\BasisMonitor-SDK-2.5.0-Windows-x64.exe -Algorithm SHA256`。
+Windows PowerShell 可執行 `Get-FileHash .\BasisMonitor-SDK-2.5.0-Windows-x64.zip -Algorithm SHA256`。
 
-SHA-256  `692306a2e74b4ec3d66828beb1ea6da9ae462e8735903471dd7ea2b4c4f5efd9`
-
+SHA-256  `90d64bbd88e385084781e7ab502c76b508c0c6e060a6cd4d4b4d6eb3a8576747`
